@@ -6,7 +6,7 @@ Welcome to the mockedstreams wiki!
 2. Check if Scala Versions have updated
 3. Check if RocksDB or ScalaTest dependencies have updated
 4. Update Code; See if after updating code and dependencies tests still work
-5. See Code Coverage 
+5. See Build on Travis and Code Coverage 
 6. Update Change log
 7. Add new contributors if any
 8. Build and publish for 2.11 and for 2.12
